@@ -231,6 +231,93 @@ a.brand,a.brand:hover{text-decoration:none;color:var(--txt)}
 #topbar b{display:block!important;color:var(--txt)}
 #topbar .themebtn{flex:none!important;width:auto!important;margin-left:auto}
 .chr.cur .sub,.chr.cur .n,.chr.cur .st,.chr.cur .st span{color:#475467}[data-theme=dark] .chr.cur .sub,[data-theme=dark] .chr.cur .n,[data-theme=dark] .chr.cur .st span{color:#C9CFDB}
+
+/* ===== Candle reference card (#/candles), Dec 7, 2026 ===== */
+.cc-page{max-width:980px;margin:0 auto;color:var(--txt)}
+.cc-tools{display:flex;gap:8px;justify-content:space-between;margin-bottom:14px;flex-wrap:wrap}
+.cc-top{display:flex;align-items:center;justify-content:space-between;gap:16px;background:linear-gradient(135deg,#1E1B4B,#312E81);color:#fff;border-radius:var(--r-lg);padding:20px 24px}
+.cc-top .eyebrow{color:#C7D2FE;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.cc-top h1{color:#fff;margin:4px 0 2px;font-size:30px;line-height:1.15}
+.cc-sub{margin:0;color:#E0E7FF;font-size:16px}
+.cc-wick{width:64px;height:64px;border-radius:50%;background:#fff;flex:0 0 auto;object-fit:cover}
+.cc-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 2px 14px;font-size:13.5px;color:var(--txt2)}
+.cc-legend span{display:inline-flex;align-items:center;gap:6px}
+.cc-sw{display:inline-block;width:12px;height:16px;border-radius:3px}
+.cc-sw.cc-up{background:var(--upc)}.cc-sw.cc-dn{background:var(--dnc)}
+.cc-sw.cc-dash{width:22px;height:0;border-top:2px dashed var(--mut);border-radius:0}
+.cc-gloss{margin:-6px 2px 14px;font-size:13.5px;line-height:1.45;color:var(--txt2)}
+.cc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cc-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:12px 14px 12px;break-inside:avoid;page-break-inside:avoid}
+.cc-h{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line2);padding-bottom:8px;margin-bottom:8px}
+.cc-num{display:inline-grid;place-items:center;min-width:34px;height:28px;padding:0 6px;border-radius:8px;background:var(--acc);color:#fff;font-weight:800;font-size:14px}
+.cc-h h2{margin:0;font-size:18px;line-height:1.25;color:var(--h)}
+.cc-type{font-weight:600;color:var(--mut)}
+.cc-card.cc-up .cc-type{color:var(--up)}
+.cc-card.cc-dn .cc-type{color:var(--dn)}
+.cc-body{display:grid;grid-template-columns:118px 1fr;gap:12px;align-items:center}
+.cc-fig{display:flex;justify-content:center;background:var(--card2);border:1px solid var(--line2);border-radius:10px;padding:4px}
+.cc-svg{width:100%;height:auto;max-width:124px;display:block}
+.cc-svg .cc-up{fill:var(--upc);stroke:var(--upc)}
+.cc-svg .cc-dn{fill:var(--dnc);stroke:var(--dnc)}
+.cc-svg .cc-lvl{stroke:var(--mut);stroke-width:1.6;stroke-dasharray:5 4}
+.cc-txt h3{margin:0 0 4px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--acc)}
+.cc-txt ul{margin:0 0 6px;padding-left:18px}
+.cc-txt li{margin:2px 0;font-size:14.5px;line-height:1.4}
+.cc-txt p{margin:0;font-size:14px;line-height:1.45;color:var(--txt2)}
+.cc-rules{margin-top:16px;border:2px solid var(--acc);border-radius:var(--r);background:var(--accs);padding:12px 18px;break-inside:avoid;page-break-inside:avoid}
+.cc-rules h2{margin:0 0 6px;font-size:17px;color:var(--acc2)}
+.cc-rules ol{margin:0;padding-left:20px}
+.cc-rules li{margin:3px 0;font-size:15px;line-height:1.4}
+.cc-longonly{margin:8px 0 0;font-size:14px;color:var(--txt2)}
+.cc-foot{margin:10px 0 0;font-size:12px;color:var(--mut);text-align:center}
+.cc-link{margin:12px 0;padding:12px 14px;border:1px dashed var(--line);border-radius:12px;background:var(--card2)}
+.cc-link p{margin:0 0 8px}
+.cc-lock h2{margin-top:0}
+@media (max-width:720px){
+ .cc-grid{grid-template-columns:1fr;gap:12px}
+ .cc-top{padding:16px 16px}
+ .cc-top h1{font-size:24px}
+ .cc-sub{font-size:14.5px}
+ .cc-wick{width:52px;height:52px}
+}
+@media (max-width:380px){
+ .cc-body{grid-template-columns:96px 1fr;gap:10px}
+}
+@media print{
+ @page{size:letter portrait;margin:0.3in}
+ html,body{background:#fff!important;color:#000!important}
+ #side,#topbar,.noprint,.cc-tools{display:none!important}
+ #app{display:block!important}
+ #main{padding:0!important;max-width:none!important;margin:0!important}
+ .cc-page{max-width:none}
+ .cc-top{background:#1E1B4B!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:5px 14px;border-radius:10px}
+ .cc-top h1{font-size:20px}
+ .cc-sub{font-size:11.5px}
+ .cc-wick{width:40px;height:40px}
+ .cc-legend{margin:4px 0 3px;font-size:10px}
+ .cc-gloss{margin:0 0 4px;font-size:10px;line-height:1.3}
+ .cc-grid{grid-template-columns:1fr 1fr;gap:5px}
+ .cc-card{box-shadow:none;padding:4px 8px;border-color:#D0D5DD}
+ .cc-h{padding-bottom:3px;margin-bottom:3px}
+ .cc-num{min-width:24px;height:18px;font-size:10.5px}
+ .cc-h h2{font-size:12.5px}
+ .cc-body{grid-template-columns:70px 1fr;gap:7px}
+ .cc-svg{max-width:62px}
+ .cc-txt h3{font-size:9.5px;margin-bottom:2px}
+ .cc-txt li{font-size:10.5px;line-height:1.3;margin:1px 0}
+ .cc-txt p{font-size:10.5px;line-height:1.3}
+ .cc-rules{margin-top:5px;padding:4px 12px}
+ .cc-rules h2{font-size:12.5px;margin-bottom:3px}
+ .cc-rules li{font-size:10.5px;margin:1px 0}
+ .cc-longonly{font-size:10.5px;margin-top:3px}
+ .cc-foot{font-size:9px;margin-top:2px}
+ .cc-svg .cc-up,.cc-sw.cc-up{fill:#12B76A;stroke:#12B76A;background:#12B76A}
+ .cc-svg .cc-dn,.cc-sw.cc-dn{fill:#F04438;stroke:#F04438;background:#F04438}
+}
+/* 6.4 completion screen: Coach Wick pop-up + badge toast docked in flow (Dec 7, 2026 fix) */
+.cc-pop-slot{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:12px}
+.cc-pop-slot:empty{display:none;margin:0}
+.cc-pop-slot>.wpop,.cc-pop-slot>.toast{position:static!important;inset:auto!important;width:100%;max-width:520px;margin:0;box-sizing:border-box;text-align:left;animation:none}
 /* ===== Bright Path v3: welcome screens + phone layout pass. Spacing scale: 4 · 8 · 12 · 16 · 24 · 32 ===== */
 :root{--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--tap:44px}
 /* welcome */
@@ -7027,10 +7114,12 @@ const GAMEP={
   const finish=()=>{clr();const was=!!st.done;const sN=stars();st.done=true;st.at=st.at||Date.now();g.done=true;g.at=0;g.best=Math.max(g.best||0,sN);g.plays=(g.plays||0)+1;
    const n=addCards(cardsForLesson(l));if(!was)addXP(10+sN,'Level complete · '+sN+' ⭐'+(n?` · ${n} flashcards added`:''));else saveP();checkBadges();if(X&&X.onDone)try{X.onDone(sN)}catch(e){}
    GAMEP.beep('win');if(typeof confetti==='function')confetti(120);
-   m.innerHTML=`<div class="g-wrap cc-${c.id}"><div class="g-card g-end pop"><div class="g-big-stars" aria-label="${sN} of 3 stars">${[1,2,3].map(k=>`<span class="${k<=sN?'on':''}" style="animation-delay:${k*0.18}s">★</span>`).join('')}</div><div class="g-done-check" aria-hidden="true">✓</div><h2>Concept complete!</h2><p>${esc(G.name||l.t)} · Core Concept ${l.num}</p>${bubble(G.end||'You did it, one step at a time. That’s how every pro learned.','cheer')}
+   m.innerHTML=`<div class="g-wrap cc-${c.id}"><div class="g-card g-end pop"><div class="g-big-stars" aria-label="${sN} of 3 stars">${[1,2,3].map(k=>`<span class="${k<=sN?'on':''}" style="animation-delay:${k*0.18}s">★</span>`).join('')}</div><div class="g-done-check" aria-hidden="true">✓</div><h2>Concept complete!</h2><p>${esc(G.name||l.t)} · Core Concept ${l.num}</p>
+    ${l.id==='n6_4'&&typeof candleCardOpen==='function'&&candleCardOpen()?`<div class="cc-link noprint"><p class="small mut">Keep this one-page card next to your screen: the 10 candle patterns from Level 6, what buyers and sellers were doing, and the rules that still apply.</p><a class="btn" href="#/candles">🕯️ Candle reference card</a></div>`:''}${bubble(G.end||'You did it, one step at a time. That’s how every pro learned.','cheer')}
     <div class="take"><b>🔑 What you can do now</b><ul>${l.take.map(t=>`<li>${t}</li>`).join('')}</ul></div>
     <div class="g-nav end">${X?`<a class="btn p g-next" href="${X.next||X.end}">${X.next?(X.nextT||'Next Concept')+' →':(X.endT||'Back to the map')+' →'}</a>`:nxt?`<a class="btn p g-next" href="#/lesson/${nxt.id}">Next Concept →</a>`:`<a class="btn p g-next" href="#/mastery/${c.id}">Go to the Module Exam →</a>`}<button class="btn" id="gagain">↺ Play again</button></div>
-    <p class="small mut">${was?'Concept already marked complete.':'Concept marked complete. Its flashcards are in your review deck.'} Best: ${g.best} ⭐</p></div></div>`;
+    <p class="small mut">${was?'Concept already marked complete.':'Concept marked complete. Its flashcards are in your review deck.'} Best: ${g.best} ⭐</p>${l.id==='n6_4'?'<div class="cc-pop-slot" aria-live="polite"></div>':''}</div></div>`;
+   if(l.id==='n6_4'&&typeof candleCardDockPop==='function')candleCardDockPop(m);
    $('#gagain').onclick=()=>{run.i=0;run.miss=0;run.ans={};run.got=0;R()};window.scrollTo({top:0})};
   R()},
  shuf(a,seed){const r=GAMEP.rng(seed+1);return a.map(x=>[r(),x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1])},
@@ -9296,6 +9385,153 @@ ${RULE_SHORT_BOX()}`,
  ]};
 
  if(typeof PBOSS==='object')PBOSS[2]='n2_boss';
+})();
+
+/* ---- candlecard.js ---- */
+/* ===== Candle reference card (Dec 7, 2026): a one-page printable card of 10 candle patterns, Bright Path v3 style.
+   Linked from Core Concept 6.4 and the Level 6 page; opens only after 6.1, 6.2, 6.3 and 6.4 are done, so no pattern appears before it is taught.
+   Patterns hint; they do not confirm. Stock practice is long-only: bearish patterns are a warning, never a short.
+   Original drawings (SVG) in the academy candle colors (--upc / --dnc). ===== */
+(function(){
+if(typeof ROUTES!=='object')return;
+/* Opens only when every one of the 10 card patterns has been taught (QC + Flow Review 89b2fd5, CC2-M1), and 6.1–6.4 are done.
+   Per pattern, CC_TEACH lists the lessons that teach it:
+   - old: legacy lesson ids, checked with oldDone()
+   - neu: new-course concept ids, checked with pOwn() (completed in the new course itself)
+   The legacy home follows taught.js (GLOSS_AT) where the term is listed there; tweezer and evening star are not in taught.js,
+   and both are taught in c2l4 (classic content2.js and gamesteps3.js step 5 / step 3). The new-course homes come from which
+   old steps each rebuilt 6.x lesson reuses: 6.1 reuses c2l3 steps 0–10 and c2l4 steps 0–6 (hammer, shooting star, marubozu,
+   doji, engulfing, stars, tweezers); 6.2 reuses c2l3 steps 5–14; 6.3 defines doji and spinning top and reuses c2l8 step 7.
+   pDone() is NOT used for patterns: it is true when ANY old source is done, and c2l8 (a source of 6.2, 6.3, 6.4) does not teach
+   the stars, tweezers or marubozu. So legacy c2l3 + c2l4 stays locked (no spinning top) and legacy c2l4 + c2l8 stays locked
+   (no marubozu); legacy c2l3 + c2l4 + c2l8 opens.
+   The existing requirement that 6.1, 6.2, 6.3 and 6.4 are done (pDone) is kept on top.
+   The settings "Open lessons early" override still opens the card (kept on purpose). */
+const CC_TEACH=[
+ {name:'Hammer',           old:['c2l3'],       neu:['n6_1','n6_2']},
+ {name:'Shooting star',    old:['c2l3'],       neu:['n6_1','n6_2']},
+ {name:'Bullish engulfing',old:['c2l3','c2l4'],neu:['n6_1']},
+ {name:'Bearish engulfing',old:['c2l3','c2l4'],neu:['n6_1']},
+ {name:'Morning star',     old:['c2l4'],       neu:['n6_1']},
+ {name:'Evening star',     old:['c2l4'],       neu:['n6_1']},
+ {name:'Marubozu',         old:['c2l3'],       neu:['n6_1']},
+ {name:'Doji',             old:['c2l3'],       neu:['n6_1','n6_3']},
+ {name:'Tweezer bottom',   old:['c2l4'],       neu:['n6_1']},
+ {name:'Spinning top',     old:['c2l8'],       neu:['n6_3']}
+];
+function ccPatternTaught(k){
+ return k.old.some(id=>typeof oldDone==='function'&&oldDone(id))||k.neu.some(id=>typeof pOwn==='function'&&pOwn(id))}
+function ccAllTaught(){return CC_TEACH.every(ccPatternTaught)}
+function ccOpen(){try{if(typeof P!=='undefined'&&P&&P.override)return true;
+ return typeof pDone==='function'&&pDone('n6_1')&&pDone('n6_2')&&pDone('n6_3')&&pDone('n6_4')&&ccAllTaught()}catch(e){return false}}
+const ccLink=()=>`<a class="btn" href="#/candles">🕯️ Candle reference card</a>`;
+const ccNote=()=>`<div class="cc-link noprint"><p class="small mut">Keep this one-page card next to your screen: the 10 candle patterns from Level 6, what buyers and sellers were doing, and the rules that still apply.</p>${ccLink()}</div>`;
+
+/* ---------- candle drawings: [open, high, low, close] on a 0–100 price scale ---------- */
+const W=132,H=150,TOP=10,BOT=10,BW=26;
+function candles(list,level){
+ const hi=Math.max(...list.map(k=>k[1]),level?level.p:-1e9),lo=Math.min(...list.map(k=>k[2]),level?level.p:1e9);
+ const Y=p=>TOP+(hi-p)/((hi-lo)||1)*(H-TOP-BOT);
+ const n=list.length,slot=W/n,bw=n>=3?22:BW;
+ let s='';
+ if(level){const y=Y(level.p).toFixed(1);s+=`<line class="cc-lvl" x1="4" x2="${W-4}" y1="${y}" y2="${y}"/>`}
+ list.forEach((k,i)=>{const cx=slot*(i+.5),up=k[3]>=k[0],cl=up?'cc-up':'cc-dn';
+  const t=Y(Math.max(k[0],k[3])),b=Math.max(Y(Math.min(k[0],k[3])),t+2.5);
+  s+=`<line class="${cl}" x1="${cx}" x2="${cx}" y1="${Y(k[1]).toFixed(1)}" y2="${Y(k[2]).toFixed(1)}" stroke-width="2.2"/>`+
+     `<rect class="${cl}" x="${(cx-bw/2).toFixed(1)}" y="${t.toFixed(1)}" width="${bw}" height="${(b-t).toFixed(1)}" rx="2"/>`});
+ return `<svg class="cc-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Candle drawing">${s}</svg>`;
+}
+
+/* ---------- the 10 cards ---------- */
+const CARDS=[
+ {n:'01',name:'Hammer',type:'bullish hint',tone:'up',lvl:{p:6},
+  c:[[50,74,2,68]],   /* hammer: small body at top, lower wick ≈ 5× body */
+  b:['Sellers pushed price down, but buyers pushed it back up before the close.','The long lower wick shows lower prices were rejected.'],
+  x:'After a drop, and near support, a hammer can hint that buyers are stepping in. It is only a hint until the next candle agrees.'},
+ {n:'02',name:'Shooting star',type:'bearish warning',tone:'dn',lvl:{p:96},
+  c:[[50,98,28,32]],  /* shooting star: small body at bottom, long upper wick */
+  b:['Buyers pushed price up, but sellers pushed it back down before the close.','The long upper wick shows higher prices were rejected.'],
+  x:'After a rise, and near resistance, it warns that buyers could not hold the highs. Warning: don’t buy here / consider taking profits.'},
+ {n:'03',name:'Bullish engulfing',type:'bullish hint',tone:'up',
+  c:[[64,68,42,46],[40,80,36,76]],
+  b:['A green candle whose body fully covers the red body before it.','Control changed hands in one candle: buyers took over from sellers.'],
+  x:'A hint that buyers may be taking charge after a drop. Check where it formed and what the next candle does.'},
+ {n:'04',name:'Bearish engulfing',type:'bearish warning',tone:'dn',
+  c:[[38,60,34,56],[62,66,22,26]],
+  b:['A red candle whose body fully covers the green body before it.','Control changed hands in one candle: sellers took over from buyers.'],
+  x:'A hint that sellers may be taking charge after a rise. Warning: don’t buy here / consider taking profits.'},
+ {n:'05',name:'Morning star',type:'bullish hint',tone:'up',
+  c:[[86,90,40,44],[44,58,36,52],[40,86,36,80]],   /* middle candle overlaps the first red body: no gap to explain */
+  b:['Three candles: a big red one, a small one, then a strong green one.','The green candle closes past the middle of the first red candle.'],
+  x:'The selling slowed, then buyers stepped in. After a drop, it can hint at a turn up, but it does not prove the drop is over.'},
+ {n:'06',name:'Evening star',type:'bearish warning',tone:'dn',
+  c:[[14,60,10,56],[61,74,56,66],[60,64,14,20]],
+  b:['Three candles: a big green one, a small one, then a strong red one.','The red candle closes past the middle of the first green candle.'],
+  x:'The buying slowed, then sellers stepped in. After a rise, it can hint that the rise is tiring. Warning: don’t buy here / consider taking profits.'},
+ {n:'07',name:'Marubozu',type:'strong momentum',tone:'mix',
+  c:[[6,98,4,96],[94,96,2,4]],
+  b:['A full body with little or no wick, green or red.','One side stayed in control from the open to the close.'],
+  x:'A green marubozu shows strong buying; a red one shows strong selling. Strength in one candle does not promise the next one.'},
+ {n:'08',name:'Doji',type:'indecision',tone:'mix',
+  c:[[50,86,14,50]],
+  b:['The open and the close are about the same price.','Buyers and sellers both pushed, and neither won this candle.'],
+  x:'A pause, a standoff. A doji does not say which way price goes next, so let the next candle show you.'},
+ {n:'09',name:'Tweezer bottom',type:'bullish hint',tone:'up',lvl:{p:14},
+  c:[[72,76,12,30],[30,66,12,60]],
+  b:['Two candles in a row stop at the same low.','That low was tested twice, and buyers held it both times.'],
+  x:'Two rejections of the same low can hint at support. A hint, not a promise: wait for the next candle.'},
+ {n:'10',name:'Spinning top',type:'indecision',tone:'mix',
+  c:[[46,86,14,55]],
+  b:['A small body with wicks above and below.','Both sides pushed, and neither kept much ground.'],
+  x:'Like a doji, a spinning top is a pause. At a level, watch the next candle before you decide anything.'}
+];
+
+function card(k){
+ return `<article class="cc-card cc-${k.tone}">
+  <header class="cc-h"><span class="cc-num">${k.n}</span><h2>${k.name} <span class="cc-type">(${k.type})</span></h2></header>
+  <div class="cc-body"><div class="cc-fig">${candles(k.c,k.lvl)}</div>
+   <div class="cc-txt"><h3>Psychology &amp; meaning</h3><ul>${k.b.map(t=>`<li>${t}</li>`).join('')}</ul><p>${k.x}</p></div></div>
+ </article>`;
+}
+
+ROUTES.candles=(m)=>{
+ if(!ccOpen()){
+  m.innerHTML=`<div class="card cc-lock"><h2>🔒 Candle reference card</h2><p>This one-page card opens after you finish <b>Core Concept 6.1, Momentum candles</b>, <b>Core Concept 6.2, Rejection candles</b>, <b>Core Concept 6.3, Indecision candles</b> and <b>Core Concept 6.4, Reading candles as a story</b>, so every pattern on it is one you have already learned.</p><div class="row"><a class="btn" href="#/level/6">← Level 6</a><a class="btn" href="#/phases">Course map</a></div></div>`;
+  return}
+ const face=(typeof WICK_IMG==='object'&&WICK_IMG.coachF)?`<img class="cc-wick" alt="Coach Wick" src="${WICK_IMG.coachF}" width="56" height="56">`:'';
+ m.innerHTML=`<div class="cc-page">
+  <div class="cc-tools noprint"><a class="btn" href="#/level/6">← Level 6</a><button class="btn p" type="button" onclick="window.print()">🖨 Print this card</button></div>
+  <header class="cc-top"><div><div class="eyebrow">MarketFluent Academy · Reference card · after Core Concept 6.4</div>
+    <h1>10 Candlestick Patterns</h1><p class="cc-sub">What buyers and sellers were doing, and what each shape can hint at</p></div>${face}</header>
+  <div class="cc-legend"><span><i class="cc-sw cc-up"></i>Green candle: closed above its open (buyers won the candle)</span><span><i class="cc-sw cc-dn"></i>Red candle: closed below its open (sellers won the candle)</span><span><i class="cc-sw cc-dash"></i>Dashed line: a price that was tested</span></div>
+  <p class="cc-gloss"><b>Support</b> is a price where drops have stopped before; <b>resistance</b> is a price where rises have stopped before (you’ll use these again in 8.1). <b>Taking profits</b> means selling shares you already own for a gain.</p>
+  <div class="cc-grid">${CARDS.map(card).join('')}</div>
+  <section class="cc-rules"><h2>Before you act on any pattern</h2><ol>
+    <li><b>Patterns hint; they don’t confirm.</b> Wait for the next candle to confirm.</li>
+    <li>A pattern matters most <b>at a support or resistance level</b>, not in the middle of nowhere.</li>
+    <li><b>Your stop and the 1% rule still apply.</b> No pattern replaces them.</li>
+   </ol>
+   <p class="cc-longonly">Stock practice in this course is long-only. A bearish pattern is a warning (don’t buy here, or consider taking profits), not a reason to bet on a fall.</p></section>
+  <p class="cc-foot">MarketFluent Academy · Candle reference card · Made-up candle shapes for learning, not real prices.</p>
+ </div>`;
+};
+
+/* Link on the Level 6 page, only once 6.1, 6.2, 6.3 and 6.4 are done (same ccOpen gate) */
+if(ROUTES.level){const _lv=ROUTES.level;ROUTES.level=(m,arg)=>{_lv(m,arg);if(+arg===6&&ccOpen()){const ol=m.querySelector('ol.lv-ls');if(ol)ol.insertAdjacentHTML('afterend',ccNote())}}}
+
+/* 6.4 completion screen: the Coach Wick pop-up (fixed, bottom) and the badge toast would sit on top of the card-link text
+   and buttons on phones. Move both into a slot at the end of the completion card, in normal flow, so the message stays
+   visible and nothing is covered. They still fade out on their own timers. */
+function candleCardDockPop(m){
+ const slot=m.querySelector('.cc-pop-slot');if(!slot)return;
+ const dock=()=>{if(!slot.isConnected)return;
+  document.querySelectorAll('body > .wpop, body > .toast').forEach(e=>{e.classList.add('cc-docked');slot.appendChild(e)})};
+ dock();
+ const obs=new MutationObserver(dock);obs.observe(document.body,{childList:true});
+ setTimeout(()=>obs.disconnect(),8000);
+}
+window.candleCardOpen=ccOpen;window.candleCardTeach=CC_TEACH;
+window.candleCardDockPop=candleCardDockPop;
 })();
 
 /* ---- helperfiles.js ---- */
